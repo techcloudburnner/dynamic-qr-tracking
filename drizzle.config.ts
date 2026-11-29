@@ -7,7 +7,7 @@ export default defineConfig({
   schema: "./src/db/schema.ts",
   out: "./drizzle",
   dbCredentials: {
-    url: process.env.DATABASE_URL!,
+    url: postgresql://neondb_owner:npg_1CTiIn7lhkVH@ep-wandering-morning-be9869rz-pooler.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require,
   },
   strict: true,
   verbose: true,
