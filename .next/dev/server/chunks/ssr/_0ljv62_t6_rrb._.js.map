@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Downloads/dynamic-qr-tracking/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-ssr']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}},
+    {"offset": {"line": 9, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Downloads/dynamic-qr-tracking/src/app/error.tsx"],"sourcesContent":["\"use client\";\nexport default function ErrorPage({ reset }: { reset: () => void }) { return <div className=\"workspace-loading\"><div className=\"loading-logo\">L<span>R</span></div><h1>A little pause in the connection.</h1><p>Your workspace couldn’t load. Let’s give it another try.</p><button className=\"button button-primary\" onClick={reset}>Reconnect to LocalReach</button></div>; }\n"],"names":["ErrorPage","reset","className","onClick"],"mappings":";;;;;AAAA;;AACe,SAASA,UAAU,EAAEC,KAAK,EAAyB;IAAI,qBAAO,8OAAC;QAAIC,WAAU;;0BAAoB,8OAAC;gBAAIA,WAAU;;oBAAe;kCAAC,8OAAC;kCAAK;;;;;;;;;;;;0BAAc,8OAAC;0BAAG;;;;;;0BAAsC,8OAAC;0BAAE;;;;;;0BAA4D,8OAAC;gBAAOA,WAAU;gBAAwBC,SAASF;0BAAO;;;;;;;;;;;;AAAwC"}}]
+}

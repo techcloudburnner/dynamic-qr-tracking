@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Admin/Downloads/dynamic-qr-tracking/src/app/loading.tsx"],"sourcesContent":["export default function Loading() { return <div className=\"workspace-loading\"><div className=\"loading-logo\">L<span>R</span></div><div className=\"loading-bar\"/><h1>Making room for your next connection.</h1><p>Your LocalReach workspace is on its way.</p></div>; }\n"],"names":["Loading","className"],"mappings":";;;;;;AAAe,SAASA;IAAY,qBAAO,8OAAC;QAAIC,WAAU;;0BAAoB,8OAAC;gBAAIA,WAAU;;oBAAe;kCAAC,8OAAC;kCAAK;;;;;;;;;;;;0BAAc,8OAAC;gBAAIA,WAAU;;;;;;0BAAe,8OAAC;0BAAG;;;;;;0BAA0C,8OAAC;0BAAE;;;;;;;;;;;;AAAoD"}}]
+}

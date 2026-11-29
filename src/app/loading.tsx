@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="workspace-loading"><div className="loading-logo">L<span>R</span></div><div className="loading-bar"/><h1>Making room for your next connection.</h1><p>Your LocalReach workspace is on its way.</p></div>; }

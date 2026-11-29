@@ -1,0 +1,10 @@
+var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/campaigns/[id]/download/route.js")
+R.c("server/chunks/node_modules_next_dist_0sdb_vvk_ijqi._.js")
+R.c("server/chunks/node_modules_drizzle-orm_06i9l1v3dqq7j._.js")
+R.c("server/chunks/node_modules_bwip-js_dist_bwipp_mjs_1n1qd67rmphtz._.js")
+R.c("server/chunks/node_modules_bwip-js_dist_bwip-js-node_mjs_03-kap9haiy88._.js")
+R.c("server/chunks/[root-of-the-server]__103exs2z5d7nv._.js")
+R.c("server/chunks/[root-of-the-server]__0pan0smz_szbm._.js")
+R.c("server/chunks/1oeh_server_app_api_campaigns_[id]_download_route_actions_07int353hmx05.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/campaigns/[id]/download/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/campaigns/[id]/download/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
